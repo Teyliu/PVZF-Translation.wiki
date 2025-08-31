@@ -2,15 +2,18 @@
 
 ## Introduction
 
-Thank you for your interest in translating **PvZ Fusion**, an exceptional fan-made game. Please note that participating in this translation effort requires a **significant investment of time and responsibility**:
+Thank you for your interest in translating **PvZ Fusion**, an exceptional fan-made game. Please note that participating in this translation effort requires a **significant investment of time and responsibility**. As of version 2.8.2, there are:
 
 - Approximately **2000 UI lines**  
 - Around **500 plant almanac entries**  
-- Roughly **200 zombie almanac entries**  
+- Roughly **200 zombie almanac entries**
+- Numerous miscellaneous texture files to translate as well  
 
 This project is **not suitable for casual or inexperienced contributors**. Translators are expected to have **basic computer literacy** and are **strongly recommended to work on a PC**.  
 
-This is a **self-directed translation project**. I will **not provide step-by-step guidance**, and contributors are expected to figure out most processes independently. While questions are permitted, and you may reach out on **Discord**, responses are not guaranteed.
+This is a **self-directed translation project**. I will **NOT** provide step-by-step guidance, and contributors are expected to figure out most processes independently. While questions are permitted, and you may reach out on **Discord**, responses are not guaranteed.
+
+> **N.B.:** This guide assumes that you are using the **MelonLoader** version of the translator mod, which is the **only officially supported** modloader. Although a BepInEx port exists, it is unlikely to receive continued support and functional details might differ slightly.
 
 ---
 
@@ -39,11 +42,13 @@ If your language is **not yet supported**, please **contact me on Discord** or *
 Translation efforts are divided into **text translations** and **sprite translations**.
 
 - **Sprite translations** require image modification skills (e.g., Photoshop). Contributors may handle this themselves or contact the **texture editing team on Discord**.  
-- **Text translations** constitute the majority of the work. There are **five main components** that are central to translation operations:
+- **Text translations** constitute the majority of the work. There are **five main components** that are central to translation operations, all of which are managed through JSON files:
+
 
 ### Almanac Translations
 
 Located in: `main/PvZ_Fusion_Translator/Localization/[language]/Almanac`
+
 
 
 | File | Purpose |
@@ -52,7 +57,7 @@ Located in: `main/PvZ_Fusion_Translator/Localization/[language]/Almanac`
 | `LawnStringsTranslate.json` | Translates plant almanac |
 | `ZombieStringsTranslate.json` | Translates zombie almanac |
 
-> **Note:** `ModdedPlantsTranslate.json` and `ModdedZombiesTranslate.json` exist for add-ons and **are not recommended** unless your primary translation is complete.
+> **N.B.:** `ModdedPlantsTranslate.json` and `ModdedZombiesTranslate.json` exist for add-ons and **are not recommended** unless your primary translation is complete.
 
 ### UI Translations
 
@@ -64,6 +69,15 @@ Located in: `main/PvZ_Fusion_Translator/Localization/[language]/Strings`
 |------|---------|
 | `translation_regexs.json` | Translates UI elements that require regex |
 | `translation_strings.json` | Translates generic UI elements without regex |
+
+
+- Editing recommendation:
+
+It is recommended to edit the JSON files directly using an advanced text editor, such as Notepad++. Almanac translations update automatically. Simply select another entry and return to see your changes. For UI translations, however, changes do not appear automatically, and you must reload the strings in-game by pressing the **Home key**, then refresh (click into another screen and return) before you can view the updates.
+
+- Metadata in JSON:
+
+JSON files include metadata, such as formatting information. While you may adjust these as needed, they do not form part of the translation and should only be modified by contributors who understand their function.
 
 ---
 
